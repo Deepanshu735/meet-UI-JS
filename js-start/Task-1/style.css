@@ -1,24 +1,70 @@
 body {
-  background: black;
+  background: #111;
+  font-family: Arial;
   display: flex;
-  justify-content: right;
+  justify-content: center;
+  padding: 40px;
 }
 
 .panel {
   width: 350px;
-  background: black;
+  background: #1f1f1f;
   border-radius: 15px;
   padding: 15px;
   color: white;
 }
 
 .header {
+  margin-bottom: 12px;
+}
+
+.button-group {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.btn {
+  flex: 1;
+  padding: 8px 12px;
+  border: 1px solid #0066cc;
+  border-radius: 20px;
+  background: #1a4d99;
+  color: white;
+  font-size: 12px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.btn:hover {
+  background: #2563eb;
+}
+
+.btn-add {
+  background: #2563eb;
+  border-color: #3b82f6;
+}
+
+.btn-add:hover {
+  background: #3b82f6;
+}
+
+.search-box input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  background: #2a2a2a;
+  color: white;
   margin-bottom: 15px;
 }
+
 .list {
   max-height: 400px;
   overflow-y: auto;
 }
+
 .user {
   display: flex;
   justify-content: space-between;
@@ -27,4 +73,19 @@ body {
   border-bottom: 1px solid #333;
 }
 
+.name {
+  font-size: 14px;
+}
 
+.icons {
+  display: flex;
+  gap: 10px;
+}
+
+.muted {
+  color: gray;
+}
+
+.speaking {
+  color: #4caf50;
+}
