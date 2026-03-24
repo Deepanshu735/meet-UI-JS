@@ -1,0 +1,30 @@
+body {
+  background: black;
+  display: flex;
+  justify-content: right;
+}
+
+.panel {
+  width: 350px;
+  background: black;
+  border-radius: 15px;
+  padding: 15px;
+  color: white;
+}
+
+.header {
+  margin-bottom: 15px;
+}
+.list {
+  max-height: 400px;
+  overflow-y: auto;
+}
+.user {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  border-bottom: 1px solid #333;
+}
+
+
